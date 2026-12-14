@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+24智能241-244分组实验报告_2024460311(21、28)_陈燚翔、白科伟、许雷豪.docx
+jin26b.pdf
